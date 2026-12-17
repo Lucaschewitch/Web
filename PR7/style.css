@@ -1,0 +1,53 @@
+/* Общие стили */
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f6f7fb;
+    color: #202038;
+    line-height: 1.5;
+}
+header {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    background: white;
+    padding: 16px 5%;
+    border-bottom: 1px solid #dedee9;
+}
+header img { width: 36px; }
+header strong { color: #6854cf; font-size: 24px; }
+header span { margin-left: auto; color: #65657c; }
+main { max-width: 960px; margin: 24px auto; padding: 0 16px; }
+section {
+    background: white;
+    padding: 24px;
+    border: 1px solid #dedee9;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+h1, h2 { margin: 0; }
+/* Карточки каталога */
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.card { background: #f6f7fb; padding: 14px; border-radius: 8px; border: 1px solid #dedee9; }
+.card h3 { margin: 0 0 5px; }
+.card p { margin: 0; color: #65657c; }
+button {
+    background: #6854cf;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 18px;
+    font: inherit;
+    cursor: pointer;
+}
+button:disabled { opacity: 0.6; cursor: default; }
+a { color: #5140ad; }
+li { margin-bottom: 12px; }
+summary { cursor: pointer; color: #5140ad; }
+/* Мобильная версия */
+@media (max-width: 600px) {
+    .cards { grid-template-columns: 1fr; }
+    header span { margin-left: 0; }
+}

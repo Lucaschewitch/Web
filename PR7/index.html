@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizLab — Практическая работа 7</title>
+    <!-- я делала сайт весь сразу, а к 7 работе приступила сильно позже, так что это просто урезанная версия сайта -->
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <img src="logo.svg" alt="Логотип QuizLab">
+        <strong>QuizLab</strong>
+        <span>Практическая работа №7</span>
+    </header>
+    <main>
+        <section>
+            <h1>Викторины</h1>
+            <p>Каталог из файла data.json.</p>
+            <p id="catalog-status" role="status">Загрузка...</p>
+            <div id="catalog" class="cards"></div>
+        </section>
+        <section>
+            <h2>Случайные вопросы</h2>
+            <p>Три лёгких вопроса на общую эрудицию из внешнего API (на английском языке).</p>
+            <!-- это ложь, они не лёгкие -->
+            <button id="load-api" type="button">Загрузить вопросы</button>
+            <p id="api-status" role="status">Нажми кнопку для загрузки.</p>
+            <ol id="questions"></ol>
+            <small>Источник: <a href="https://opentdb.com/api_config.php">Open Trivia Database</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small>
+        </section>
+    </main>
+</body>
+</html>
